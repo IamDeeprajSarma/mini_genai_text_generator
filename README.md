@@ -43,7 +43,7 @@ artificial intelligence is powerful
 Clone the repository:
 
 ```bash
-git clone https://github.com/IamDeeprajSarma/mini-genai-text-generator.git
+git clone https://github.com/IamDeeprajSarma/mini_genai_text_generator.git
 ```
 
 Install dependencies:
